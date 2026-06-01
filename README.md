@@ -2,8 +2,6 @@
 
 # Mayowa Adeniyi - Software Developer
 
-🟢 Open to work
-
 📍 Sydney, AU
 
 Always learning, always building
